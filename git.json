@@ -1,0 +1,64 @@
+[
+    {
+        " p_rel_URL " : "PriyankaJoshi04/Adventure_Work_For_Data_Engineering/main/AdventureWorks_Returns.csv",
+        " p_sink_folder " : "Returns",
+        " p_sink_file_name " : "AdventureWorks_Returns.csv"   
+    },
+
+    {
+        " p_rel_URL " : "PriyankaJoshi04/Adventure_Work_For_Data_Engineering/main/AdventureWorks_Sales_2015.csv",
+        " p_sink_folder " : "Sales_2015",
+        " p_sink_file_name " : "AdventureWorks_Sales_2015.csv"
+    },
+  
+    {
+        " p_rel_URL " : "PriyankaJoshi04/Adventure_Work_For_Data_Engineering/main/AdventureWorks_Sales_2016.csv",
+        " p_sink_folder " : "Sales_2016",
+        " p_sink_file_name " : "AdventureWorks_Sales_2016.csv"
+    },
+
+    {
+        " p_rel_URL " : "PriyankaJoshi04/Adventure_Work_For_Data_Engineering/main/AdventureWorks_Sales_2017.csv",
+        " p_sink_folder " : "Sales_2017",
+        " p_sink_file_name " : "AdventureWorks_Sales_2017.csv"
+    },
+
+    {
+        " p_rel_URL " : "PriyankaJoshi04/Adventure_Work_For_Data_Engineering/main/AdventureWorks_Territories.csv",
+        " p_sink_folder " : "Territories",
+        " p_sink_file_name " : "Territories.csv"
+    },
+
+    {
+        " p_rel_URL " : "PriyankaJoshi04/Adventure_Work_For_Data_Engineering/main/AdventureWorks_Products.csv",
+        " p_sink_folder " : "Products",
+        " p_sink_file_name " : "Products.csv"
+    },
+
+    {
+        " p_rel_URL " : "PriyankaJoshi04/Adventure_Work_For_Data_Engineering/main/AdventureWorks_Customer.csv",
+        " p_sink_folder " : "Customer",
+        " p_sink_file_name " : "Customer.csv"
+    },
+
+    {
+        " p_rel_URL " : "PriyankaJoshi04/Adventure_Work_For_Data_Engineering/main/AdventureWorks_Product_Subcategories.csv",
+        " p_sink_folder " : "Product_Subcategories",
+        " p_sink_file_name " : "Product_Subcategories.csv"
+    },
+
+    {
+        " p_rel_URL " : "PriyankaJoshi04/Adventure_Work_For_Data_Engineering/main/AdventureWorks_Product_Categories.csv",
+        " p_sink_folder " : "Product_Categories",
+        " p_sink_file_name " : "Product_Categories.csv"
+    },
+
+    {
+        " p_rel_URL " : "PriyankaJoshi04/Adventure_Work_For_Data_Engineering/main/AdventureWorks_Calendar.csv",
+        " p_sink_folder " : "Calendar",
+        " p_sink_file_name " : "Calendar.csv"
+    }
+
+
+
+]
